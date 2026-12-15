@@ -5,7 +5,7 @@
 #         self.next = next
 class Solution:
     def removeElements(self, head: ListNode | None, val: int) -> ListNode | None:
-        dummy=ListNode(0)
+        dummy=ListNode(-1)
         dummy.next=head
         cur=dummy
         while cur.next:
